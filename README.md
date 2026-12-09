@@ -1,6 +1,6 @@
 # Raj
 
-**Application security · VAPT automation · Security engineering**
+**Security engineer · Application security · VAPT automation**
 
 I build practical tools and workflows for security assessment, detection, and safer software delivery.
 
