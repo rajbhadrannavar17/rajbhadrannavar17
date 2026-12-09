@@ -49,6 +49,17 @@ Payment tokenization simulation that demonstrates safer handling of payment data
 
 [View repository](https://github.com/rajbhadrannavar17/Securing-Payments-Using-Tokenization)
 
+## PortSwigger Lab Write-ups
+
+Individual walkthroughs for six MCP security labs from PortSwigger Web Security Academy:
+
+- [SQL injection in an MCP server tool](https://rajbhadrannavar17.github.io/SQL-Injection-in-MCP-Tool/)
+- [Broken access control in an MCP server tool](https://rajbhadrannavar17.github.io/Broken-Access-Control-in-MCP-Tool/)
+- [MCP server hides tools without restricting them](https://rajbhadrannavar17.github.io/MCP-Server-Hides-Tools/)
+- [MCP server authentication fails open](https://rajbhadrannavar17.github.io/MCP-Authentication-Fails-Open/)
+- [MCP session ID used for authentication](https://rajbhadrannavar17.github.io/MCP-Session-ID-Used-for-Authentication/)
+- [MCP OAuth account takeover via dynamic client registration](https://rajbhadrannavar17.github.io/MCP-OAuth-Account-Takeover-Dynamic-Client-Registration/)
+
 ## Current Direction
 
 - Building security tools that make findings easier to validate, report, and remediate.
@@ -58,4 +69,3 @@ Payment tokenization simulation that demonstrates safer handling of payment data
 ## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rajbhadrannavar17&show_icons=true&hide_title=true&hide_border=true)
-
