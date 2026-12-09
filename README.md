@@ -1,8 +1,8 @@
-# Raj
+# Raj Bhadrannavar
 
-**Security engineer · Application security · VAPT automation**
+**Security Engineer · VAPT · AppSec · API & mobile testing · LLM security**
 
-I build practical tools and workflows for security assessment, detection, and safer software delivery.
+My projects focus on vulnerability assessment and penetration testing (VAPT), application and API security, mobile testing, LLM security, and AI-assisted security assessment. I build practical tools and document findings with actionable defensive takeaways.
 
 [Portfolio](https://rajbhadrannavar17.github.io/) · [GitHub projects](https://github.com/rajbhadrannavar17?tab=repositories)
 
@@ -26,4 +26,4 @@ Six individual walkthroughs covering MCP security, authentication, authorization
 
 ## Areas of focus
 
-Application security · Vulnerability assessment · AI security and DLP · Detection engineering · Security automation
+VAPT · Application security · API and mobile testing · LLM security · AI-assisted security assessment · Detection engineering
